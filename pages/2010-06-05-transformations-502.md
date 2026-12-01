@@ -20,7 +20,7 @@ The transforms you can apply to a path are
 <p style="text-align: center;">
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-560" height="350" src="/assets/placeholder-original-image.svg" title="transf4" width="331"/></a>
+<a href="/assets/recovered/2010/06/transf4.png"><img alt="" class="size-full wp-image-560" height="350" src="/assets/recovered/2010/06/transf4.png" title="transf4" width="331"/></a>
 <figcaption>Hexagon scaled by 2 along the Y axis</figcaption>
 </figure>
 
@@ -32,7 +32,7 @@ The transforms you can apply to a path are
 
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-558" height="303" src="/assets/placeholder-original-image.svg" title="transf1" width="313"/></a>
+<a href="/assets/recovered/2010/06/transf1.png"><img alt="" class="size-full wp-image-558" height="303" src="/assets/recovered/2010/06/transf1.png" title="transf1" width="313"/></a>
 <figcaption>A hexagon after a rotation of 15 degrees</figcaption>
 </figure>
 <ol>
@@ -42,7 +42,7 @@ The transforms you can apply to a path are
 
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-559" height="293" src="/assets/placeholder-original-image.svg" title="transf2" width="353"/></a>
+<a href="/assets/recovered/2010/06/transf2.png"><img alt="" class="size-full wp-image-559" height="293" src="/assets/recovered/2010/06/transf2.png" title="transf2" width="353"/></a>
 <figcaption>Hexagon after a translation along the x axis</figcaption>
 </figure>
 <ol>

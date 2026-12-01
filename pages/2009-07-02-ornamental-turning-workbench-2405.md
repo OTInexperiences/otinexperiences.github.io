@@ -27,7 +27,7 @@ Generally there are two stages to producing a the gcode for a particular design.
 The main window of  the general view of my software shown below contains several dockable windows. The main window shown is a two dimensional colour coded display showing the paths defined so far.
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-696" height="534" src="/assets/placeholder-original-image.svg" title="OTWB" width="745"/></a>
+<a href="/assets/recovered/2009/07/OTWB.png"><img alt="" class="size-full wp-image-696" height="534" src="/assets/recovered/2009/07/OTWB.png" title="OTWB" width="745"/></a>
 <figcaption>General view of OTWB</figcaption>
 </figure>
 

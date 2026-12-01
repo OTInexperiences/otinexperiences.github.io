@@ -27,7 +27,7 @@ All types of project have some common essential details which will be held in an
 </ul>
 Only one of the last two categories will be displayed depending on the project type.
 <h3>General</h3>
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-384 alignnone" height="373" src="/assets/placeholder-original-image.svg" title="Screenshot-Project Information1" width="491"/></a>
+<a href="/assets/recovered/2009/07/Screenshot-Project-Information1.png"><img alt="" class="size-full wp-image-384 alignnone" height="373" src="/assets/recovered/2009/07/Screenshot-Project-Information1.png" title="Screenshot-Project Information1" width="491"/></a>
 
 This panel allows you to
 <ul>
@@ -42,7 +42,7 @@ This panel allows you to
 <li>Add some textual notes to describe the project.</li>
 </ul>
 <h3>Axes</h3>
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-385 alignnone" height="373" src="/assets/placeholder-original-image.svg" title="Screenshot-Project Information2" width="491"/></a>
+<a href="/assets/recovered/2009/07/Screenshot-Project-Information2.png"><img alt="" class="size-full wp-image-385 alignnone" height="373" src="/assets/recovered/2009/07/Screenshot-Project-Information2.png" title="Screenshot-Project Information2" width="491"/></a>
 
 This panel allows you to
 <ul>
@@ -54,7 +54,7 @@ This panel allows you to
 <li>Specify the Axes to be used in the gcode.</li>
 </ul>
 <h3>Machining Data</h3>
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-386 alignnone" height="373" src="/assets/placeholder-original-image.svg" title="Screenshot-Project Information3" width="491"/></a>
+<a href="/assets/recovered/2009/07/Screenshot-Project-Information3.png"><img alt="" class="size-full wp-image-386 alignnone" height="373" src="/assets/recovered/2009/07/Screenshot-Project-Information3.png" title="Screenshot-Project Information3" width="491"/></a>
 
 This  panel allows you to
 <ul>
@@ -66,20 +66,20 @@ This  panel allows you to
 <li>Specify if the depth is to be in the negative direction as is standard on CNC systems.</li>
 </ul>
 <h3>Tool Box</h3>
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-387 alignnone" height="373" src="/assets/placeholder-original-image.svg" title="Screenshot-Project Information4" width="491"/></a>
+<a href="/assets/recovered/2009/07/Screenshot-Project-Information4.png"><img alt="" class="size-full wp-image-387 alignnone" height="373" src="/assets/recovered/2009/07/Screenshot-Project-Information4.png" title="Screenshot-Project Information4" width="491"/></a>
 
 This panel allows you to add tools, giving their length and diameter. The currently selected tool is highlighted.
 <h3>Surface</h3>
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-388 alignnone" height="373" src="/assets/placeholder-original-image.svg" title="Screenshot-Project Information5" width="491"/></a>
+<a href="/assets/recovered/2009/07/Screenshot-Project-Information5.png"><img alt="" class="size-full wp-image-388 alignnone" height="373" src="/assets/recovered/2009/07/Screenshot-Project-Information5.png" title="Screenshot-Project Information5" width="491"/></a>
 
 This panel allows you to specify the name of a surface file and if it is to be used in a project.  If the follow surface flag is set true then the toolpath display and the gcode generated will reflect this.
 <h3>Data</h3>
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-389 alignnone" height="373" src="/assets/placeholder-original-image.svg" title="Screenshot-Project Information6" width="491"/></a>
+<a href="/assets/recovered/2009/07/Screenshot-Project-Information6.png"><img alt="" class="size-full wp-image-389 alignnone" height="373" src="/assets/recovered/2009/07/Screenshot-Project-Information6.png" title="Screenshot-Project Information6" width="491"/></a>
 
 This panel allows you to select the headstock file and the execution script file (** not yet implemented).  Also you can set the default values for radius and angle increment when creating a profile rosette. Use this option to also specify if by default paths are closed. And also you can set maximum and minimum limits for blending values.  Finally you can specify which lattices are part of the project.
 
 Note ** that the Executor is not implemented. But when implemented is intended to be a text file that will act as a script to manage the process of generating paths and code.
 <h3>Display</h3>
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-390 alignnone" height="373" src="/assets/placeholder-original-image.svg" title="Screenshot-Project Information7" width="491"/></a>
+<a href="/assets/recovered/2009/07/Screenshot-Project-Information7.png"><img alt="" class="size-full wp-image-390 alignnone" height="373" src="/assets/recovered/2009/07/Screenshot-Project-Information7.png" title="Screenshot-Project Information7" width="491"/></a>
 
 This panel lets you set the colours of various items shown in the graphical  displays.

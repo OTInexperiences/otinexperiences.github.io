@@ -29,7 +29,7 @@ From left to right the buttons along the upermost button bar allow you to
 <li>Save all selected paths to the project folder.</li>
 <li>Open paths selected from the project folder.</li>
 </ol>
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="aligncenter size-full wp-image-675" height="970" src="/assets/placeholder-original-image.svg" title="model-explorer1" width="431"/></a>
+<a href="/assets/recovered/2009/08/model-explorer1.png"><img alt="" class="aligncenter size-full wp-image-675" height="970" src="/assets/recovered/2009/08/model-explorer1.png" title="model-explorer1" width="431"/></a>
 
 The five buttons along the middle button bar allow you to
 <ol>
@@ -43,7 +43,7 @@ The bottom half of the panel is a <a href="http://blog.alanbattersby.co.uk/ornam
 
 The mode explorer has a pop-up menu that appears when you select one or more paths and click the right mouse button.
 
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="aligncenter size-full wp-image-685" height="290" src="/assets/placeholder-original-image.svg" title="model-explorer-popup" width="426"/></a>
+<a href="/assets/recovered/2009/08/model-explorer-popup.png"><img alt="" class="aligncenter size-full wp-image-685" height="290" src="/assets/recovered/2009/08/model-explorer-popup.png" title="model-explorer-popup" width="426"/></a>
 
 The options on that menu apply to paths and allow you to
 <ul>
@@ -56,6 +56,6 @@ The options on that menu apply to paths and allow you to
 </ul>
 Furthermore a path such as an area or reference can itself refer to other paths. You can inspect these other paths by expanding the tree node for the root path.
 
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="aligncenter size-full wp-image-686" height="156" src="/assets/placeholder-original-image.svg" title="model-explorer3" width="474"/></a>
+<a href="/assets/recovered/2009/08/model-explorer3.png"><img alt="" class="aligncenter size-full wp-image-686" height="156" src="/assets/recovered/2009/08/model-explorer3.png" title="model-explorer3" width="474"/></a>
 
 In the image above Path_1 is a simple path with no other constituents. Path_2 is a reference so has a constituent path but the root (ie Path_2) has not been expanded. Whilst Path_3 also a path reference has been expanded to allow us to inspect its constituent, which shows us that Path_3 is a reference to Path_1.

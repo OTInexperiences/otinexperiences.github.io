@@ -18,7 +18,7 @@ redirect_from:
 I was trying too hard to get my bowl finished for tomorrow, but made a big mistake. The pattern was cut correctly (given yesterdays mistake)  through most of the wood but when I came to cast the pewter I found that the only ingot I had was insufficient!!!
 
 <figure class="wp-recovered-caption">
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2010/11/img_0059-Modified.jpg"><img alt="" class="size-medium wp-image-746" height="204" src="/assets/placeholder-original-image.svg" title="img_0059 (Modified)" width="300"/></a>
+<a href="/assets/recovered/2010/11/img_0059-Modified.jpg"><img alt="" class="size-medium wp-image-746" height="204" src="/assets/recovered/2010/11/img_0059-Modified.jpg" title="img_0059 (Modified)" width="300"/></a>
 <figcaption>oops not enough pewter</figcaption>
 </figure>
 
@@ -28,4 +28,4 @@ The positive part of this is that I found the casting easy and clean. I melted t
 
 An image showing my leveling table made from a bit of aluminum plate and three bolts is shown below. Notice the bubble is in the middle
 
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2010/11/img_0062-Modified.jpg"><img alt="" class="aligncenter size-medium wp-image-749" height="187" src="/assets/placeholder-original-image.svg" title="img_0062 (Modified)" width="300"/></a>
+<a href="/assets/recovered/2010/11/img_0062-Modified.jpg"><img alt="" class="aligncenter size-medium wp-image-749" height="187" src="/assets/recovered/2010/11/img_0062-Modified.jpg" title="img_0062 (Modified)" width="300"/></a>

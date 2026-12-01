@@ -19,7 +19,7 @@ I have most recently been busy creating a tool post which is driven by a stepper
 
 
 <figure class="wp-recovered-caption">
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2010/10/img_0052-tool-post.jpg"><img alt="" class="size-large wp-image-724" height="426" src="/assets/placeholder-original-image.svg" title="img_0052 (tool-post)" width="614"/></a>
+<a href="/assets/recovered/2010/10/img_0052-tool-post.jpg"><img alt="" class="size-large wp-image-724" height="426" src="/assets/recovered/2010/10/img_0052-tool-post.jpg" title="img_0052 (tool-post)" width="614"/></a>
 <figcaption>new tool post holding cutting frame</figcaption>
 </figure>
 
@@ -27,14 +27,14 @@ The tool post has a range of 150mm (6 inches) and may be clamped anywhere along 
 
 The cutting frame is universal in that the cutter may be rotated to cut both horizontally and vertically and all angles in-between.
 
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2010/10/img_0045-cf-4.jpg"><img alt="" class="aligncenter size-medium wp-image-718" height="251" src="/assets/placeholder-original-image.svg" title="img_0045 (cf-4)" width="300"/></a>
+<a href="/assets/recovered/2010/10/img_0045-cf-4.jpg"><img alt="" class="aligncenter size-medium wp-image-718" height="251" src="/assets/recovered/2010/10/img_0045-cf-4.jpg" title="img_0045 (cf-4)" width="300"/></a>
 
 The head and shaft are separate so that other heads may be used. I have a smaller head that holds a small hss bar.
 <p style="text-align: center;"></p>
 
 
 <figure class="wp-recovered-caption">
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2010/10/img_0044-cf-5.jpg"><img alt="" class="size-large wp-image-717" height="368" src="/assets/placeholder-original-image.svg" title="img_0044 (cf-5)" width="356"/></a>
+<a href="/assets/recovered/2010/10/img_0044-cf-5.jpg"><img alt="" class="size-large wp-image-717" height="368" src="/assets/recovered/2010/10/img_0044-cf-5.jpg" title="img_0044 (cf-5)" width="356"/></a>
 <figcaption>alternative cutter head</figcaption>
 </figure>
 

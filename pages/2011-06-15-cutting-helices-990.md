@@ -50,7 +50,7 @@ This information is encapsulated in the following g code subroutine which uses n
  g90 g0 u [#&lt;_safeheight&gt;] (move cutter absolutely to safe height)
 o&lt;helix&gt; endsub</pre>
 <h2>Properties we need</h2>
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="alignnone size-medium wp-image-992" height="355" src="/assets/placeholder-original-image.svg" title="helix figure" width="241"/></a>
+<a href="/assets/recovered/2011/06/helix.png"><img alt="" class="alignnone size-medium wp-image-992" height="355" src="/assets/recovered/2011/06/helix-204x300.png" title="helix figure" width="241"/></a>
 
 We need to give
 <ol>

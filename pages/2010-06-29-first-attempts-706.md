@@ -18,7 +18,7 @@ I first started by using a simple stepper motor based CNC system. I mounted a st
 <div><dl id="attachment_6"> <dt><img alt="View of stepper motor mounted on my lathe headstock" height="277" src="/assets/placeholder-original-image.svg" title="lathe stepper" width="368"/></dt> <dd>View of stepper motor mounted on my lathe headstock</dd> </dl></div>
 I also added a cheap XY table to the lathe bed also controlled by stepper motors. On which I have mounted bracket capable of holding either a a <a href="http://www.proxxon-direct.com/acatalog/Mill_Drill_system_BFW_40_E_with_controller.html" target="_blank">proxxon</a> BFW40 milling motor, a simple probe and a simple OT cutting frame.
 <div><dl id="attachment_10"> <dt><img alt="XY table mounted on lathe" height="225" src="/assets/recovered/791271f69e-IMG_1556-300x225.png" title="IMG_1556" width="300"/></dt> <dd>XY table mounted on lathe</dd> </dl></div>
-<div><dl id="attachment_12"> <dt><img alt="IMG_0038" height="277" src="/assets/placeholder-original-image.svg" title="IMG_0038" width="368"/></dt> <dd>View of XY table with milling head</dd> </dl></div>
+<div><dl id="attachment_12"> <dt><img alt="IMG_0038" height="277" src="/assets/recovered/2009/07/IMG_0038.jpg" title="IMG_0038" width="368"/></dt> <dd>View of XY table with milling head</dd> </dl></div>
 The image above also shows my Cole jaws attached to my chuck. I milled a perspex sheet to fit over the jaws and present a smooth surface on which I can attach paper. I can run the machine using a pencil instead of a cutter to see if the pattern is turning out as I intended.
 
 I am using some free Linux based software called <a href="http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?EmcKnowledgeBase" target="_blank" title="Emc2">emc</a> to control the motors.

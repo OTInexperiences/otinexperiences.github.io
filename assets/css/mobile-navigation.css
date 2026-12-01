@@ -1,0 +1,60 @@
+/* Scoped mobile navigation; desktop and legacy fallback remain unchanged. */
+.oti-menu-toggle[hidden], #oti-mobile-menu:not([open]) { display: none !important; }
+.oti-menu-toggle { display: none; }
+#oti-mobile-menu { box-sizing: border-box; position: fixed; inset: 0; margin: 0; border: 0; padding: 0; width: 100%; height: 100vh; height: 100dvh; max-width: none; max-height: none; overflow-y: auto; overscroll-behavior: contain; background: #fdfdfd; color: #111; font: inherit; }
+#oti-mobile-menu::backdrop { background: #fdfdfd; }
+.oti-menu-inner { box-sizing: border-box; display: flex; flex-direction: column; min-height: 100%; padding: 16px 24px; }
+.oti-menu-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid #ddd; padding-bottom: 12px; font-size: 24px; }
+.oti-menu-heading a { color: inherit; }
+.oti-menu-close, .oti-menu-toggle { background: transparent; border: 0; color: inherit; font: inherit; cursor: pointer; align-items: center; justify-content: center; gap: 8px; min-height: 44px; min-width: 44px; padding: 4px 8px; }
+.oti-menu-close { display: inline-flex; }
+.oti-menu-links { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 24px 0; }
+.oti-menu-links a { font-size: 22px; line-height: 1.4; padding: 8px 0; }
+.oti-menu-links a[aria-current="page"] { text-decoration: underline; font-weight: 600; }
+.oti-menu-footer { margin-top: auto; border-top: 1px solid #ddd; padding: 16px 0; font-style: italic; }
+html.oti-menu-open { overflow: hidden; }
+@media (max-width: 600px) {
+  .site-nav.oti-menu-ready > label, .site-nav.oti-menu-ready > .trigger, .site-nav.oti-menu-ready > .nav-trigger { display: none !important; }
+  .site-nav.oti-menu-ready .oti-menu-toggle:not([hidden]) { display: inline-flex; }
+}
+
+/* Keep only the navigation row pinned; branding scrolls normally. */
+.oti-sticky-nav { position: sticky; top: 0; z-index: 1000; background: #fdfdfd; border-bottom: 1px solid #e8e8e8; }
+.oti-sticky-nav > .wrapper { padding-top: 0; padding-bottom: 0; }
+.oti-sticky-nav .site-nav { position: relative; top: auto; right: auto; float: none; }
+.site-header { position: relative; top: auto; border-bottom: 0; }
+html { scroll-padding-top: 80px; }
+@media (max-width: 600px) {
+  .oti-sticky-nav { padding: 2px 0; }
+  .oti-sticky-nav .site-nav { text-align: right; }
+}
+
+/* Desktop: legacy mobile controls must never appear outside the header. */
+@media (min-width: 601px) {
+  .oti-sticky-nav .site-nav > .nav-trigger,
+  .oti-sticky-nav .site-nav > label,
+  .oti-sticky-nav .site-nav > .oti-menu-toggle { display: none !important; }
+  .oti-sticky-nav .site-nav > .trigger { display: block !important; }
+}
+
+/* Mobile branding inside the sticky navigation row. */
+.oti-mobile-title { display: none; }
+@media (max-width: 600px) {
+  .site-header .oti-brand-title { display: none !important; }
+  .oti-sticky-nav .site-nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: transparent; }
+  .oti-sticky-nav .oti-mobile-title { display: block; color: inherit; font-size: clamp(16px, 5.5vw, 24px); font-weight: 300; letter-spacing: -1px; line-height: 1.2; text-decoration: none; text-align: left; }
+  .oti-sticky-nav .oti-menu-toggle { flex-shrink: 0; margin-left: auto; padding-right: 0; }
+  .oti-sticky-nav .site-nav > .trigger { flex-basis: 100%; }
+}
+
+/* Bring the banner and sticky navigation together on mobile. */
+@media (max-width: 600px) {
+  .site-header > .wrapper > a[aria-label="OTInexperiences homepage"] { margin-bottom: 4px !important; }
+  .site-header { min-height: 0; padding-bottom: 0; }
+  .oti-sticky-nav .site-nav { line-height: normal; margin-top: 0; margin-bottom: 0; }
+}
+
+/* Align the mobile tagline with the right edge of the banner. */
+@media (max-width: 600px) {
+  .site-header .oti-brand-tagline { font-size: 12px !important; margin-left: auto; text-align: right; }
+}

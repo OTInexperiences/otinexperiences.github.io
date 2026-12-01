@@ -22,13 +22,13 @@ I envisage that the final system will have a small display for showing output st
 <td>
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-medium wp-image-878" height="210" src="/assets/placeholder-original-image.svg" title="IMG_0042" width="202"/></a>
+<a href="/assets/recovered/2011/02/IMG_0042.jpg"><img alt="" class="size-medium wp-image-878" height="210" src="/assets/recovered/2011/02/IMG_0042-289x300.jpg" title="IMG_0042" width="202"/></a>
 <figcaption>Netduino with simple display</figcaption>
 </figure></td>
 <td>
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-1167" height="194" src="/assets/placeholder-original-image.svg" title="IMG_0350" width="258"/></a>
+<a href="/assets/recovered/2011/02/IMG_0350.jpg"><img alt="" class="size-full wp-image-1167" height="194" src="/assets/recovered/2011/02/IMG_0350.jpg" title="IMG_0350" width="258"/></a>
 <figcaption>Fez Panda 2 with display and keypad</figcaption>
 </figure></td>
 </tr>

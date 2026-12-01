@@ -3,16 +3,22 @@
     {%- assign default_paths = site.pages | map: "path" -%}
     {%- assign page_paths = site.header_pages | default: default_paths -%}
     <div style="display:flex; justify-content:space-between; align-items:baseline; gap:4px 16px; flex-wrap:wrap;">
-      <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
-      <span style="font-style:italic; font-size:14px;">OT for the 21st century!!</span>
+      <a class="site-title oti-brand-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      <span class="oti-brand-tagline" style="font-style:italic; font-size:14px;">OT for the 21st century!!</span>
     </div>
     <a href="{{ '/' | relative_url }}" aria-label="OTInexperiences homepage" style="display:block; margin: 0 0 14px;">
       <img src="{{ '/assets/images/cropped-hdr4.jpg' | relative_url }}" alt="Blue ornamental turning patterns" style="display:block; width:100%; height:auto;">
     </a>
 
 
+  </div>
+</header>
+
+<div class="oti-sticky-nav">
+  <div class="wrapper">
     {%- if page_paths -%}
-      <nav class="site-nav">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="oti-mobile-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
         <input type="checkbox" id="nav-trigger" class="nav-trigger" />
         <label for="nav-trigger">
           <span class="menu-text">
@@ -26,13 +32,29 @@
           </span>
         </label>
         
+        <button type="button" class="oti-menu-toggle" aria-label="Open menu" aria-haspopup="dialog" aria-controls="oti-mobile-menu" aria-expanded="false" hidden>Menu <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
         <div class="trigger">
           {%- for item in site.data.navigation -%}
-            <a class="page-link" href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+            <a class="page-link" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
           {%- endfor -%}
         </div>
 
       </nav>
     {%- endif -%}
   </div>
-</header>
+</div>
+
+<dialog id="oti-mobile-menu" aria-label="Main navigation">
+  <div class="oti-menu-inner">
+    <div class="oti-menu-heading">
+      <a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      <button type="button" class="oti-menu-close" aria-label="Close menu" autofocus><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </div>
+    <nav class="oti-menu-links" aria-label="Mobile navigation">
+      {% for item in site.data.navigation %}
+      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+      {% endfor %}
+    </nav>
+    <div class="oti-menu-footer">{{ site.description | escape }}</div>
+  </div>
+</dialog>

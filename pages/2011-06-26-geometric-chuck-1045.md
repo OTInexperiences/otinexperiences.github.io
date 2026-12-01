@@ -31,23 +31,23 @@ Examples
 This first example shows a single circular stage whose radius is 100mm
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"> <img alt="" class="size-medium wp-image-1054" height="192" src="/assets/placeholder-original-image.svg" title="Geochuck1" width="300"/></a>
+<a href="/assets/recovered/2011/06/Geochuck1.png"> <img alt="" class="size-medium wp-image-1054" height="192" src="/assets/recovered/2011/06/Geochuck1-300x192.png" title="Geochuck1" width="300"/></a>
 <figcaption>Single circular stage</figcaption>
 </figure>
 
 Then we can add a second circular stage and set its radius to 50mm and its  spindle speed ratio to 2 : 3 and rotating in the opposite direction to the first stage.
 
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="aligncenter size-medium wp-image-1053" height="175" src="/assets/placeholder-original-image.svg" title="Geochuck2" width="300"/></a>
+<a href="/assets/recovered/2011/06/Geochuck2.png"><img alt="" class="aligncenter size-medium wp-image-1053" height="175" src="/assets/recovered/2011/06/Geochuck2-300x175.png" title="Geochuck2" width="300"/></a>
 
 Now change the second rosette and make it an ellipse whose Major radius is 80, keep the minor radius at 50 then we get.
 
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="aligncenter size-medium wp-image-1055" height="179" src="/assets/placeholder-original-image.svg" title="Geochuck3" width="300"/></a>
+<a href="/assets/recovered/2011/06/Geochuck3.png"><img alt="" class="aligncenter size-medium wp-image-1055" height="179" src="/assets/recovered/2011/06/Geochuck3-300x179.png" title="Geochuck3" width="300"/></a>
 
 Whilst not to attractive it does show the difference
 
 Now finally change the first stage to an ellipse whose major radius is 100 but whose minor radius is 20
 
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="aligncenter size-medium wp-image-1056" height="155" src="/assets/placeholder-original-image.svg" title="Geochuck4" width="300"/></a>
+<a href="/assets/recovered/2011/06/Geochuck4.png"><img alt="" class="aligncenter size-medium wp-image-1056" height="155" src="/assets/recovered/2011/06/Geochuck4-300x155.png" title="Geochuck4" width="300"/></a>
 
 What happened there!!!
 

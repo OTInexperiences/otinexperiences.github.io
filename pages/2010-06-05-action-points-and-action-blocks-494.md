@@ -15,12 +15,12 @@ parent: "/software/ornamental-turning-workbench/paths/"
 ---
 <h3>Action Points</h3>
 Each vertex may be designated an action point which  is a point at which some designated action is to occur.
-<div><dl id="attachment_489"> <dt><a href="/assets/placeholder-original-image.svg"><img alt="" height="260" src="/assets/placeholder-original-image.svg" title="path7" width="635"/></a></dt> <dd>Action point is hilighted in purple</dd> </dl></div>
+<div><dl id="attachment_489"> <dt><a href="/assets/recovered/2009/12/path7.png"><img alt="" height="260" src="/assets/recovered/2009/12/path7.png" title="path7" width="635"/></a></dt> <dd>Action point is hilighted in purple</dd> </dl></div>
 These actions are represented by ActionBlocks which define the action and also hold any further required parameters.
 <h3>Creating Action Points</h3>
 Action points may be assigned to path vertices manually by selecting the vertex in the vertex explorer, right click to show the menu and then selecting Add Action Point. You can also use this menu to remove an action point or to remove all action points.
 
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="alignnone size-full wp-image-552" height="193" src="/assets/placeholder-original-image.svg" title="actionpoint2" width="501"/></a>
+<a href="/assets/recovered/2010/06/actionpoint2.png"><img alt="" class="alignnone size-full wp-image-552" height="193" src="/assets/recovered/2010/06/actionpoint2.png" title="actionpoint2" width="501"/></a>
 
 Another way to create action points is through the use of an action rule.  Currently there are four action rules. The first two rules are Index rules as they depend upon the vertexes position in the path whilst rules 3 and 4 are vertex rules as they require data based on the vertex itself.
 
@@ -33,7 +33,7 @@ The rules are
 </ol>
 To apply an action rule select your path in the paths explorer, right click and choose theAction Rule sub menu
 
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="alignnone size-full wp-image-553" height="248" src="/assets/placeholder-original-image.svg" title="actionpoint3" width="644"/></a>
+<a href="/assets/recovered/2010/06/actionpoint3.png"><img alt="" class="alignnone size-full wp-image-553" height="248" src="/assets/recovered/2010/06/actionpoint3.png" title="actionpoint3" width="644"/></a>
 
 Then choose Create rule and the rule will be applied after you have filled in the relevant information such as the value of N for an every N type rule.
 
@@ -42,7 +42,7 @@ You can also use the Action rule sub menu to edit a rule, re apply a rule , or r
 Note that when you create an every N rule the default value of N is set to 1. You must then change this to the  value you want and re-apply the rule.
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-556" height="414" src="/assets/placeholder-original-image.svg" title="actionpoint4" width="426"/></a>
+<a href="/assets/recovered/2010/06/actionpoint4.png"><img alt="" class="size-full wp-image-556" height="414" src="/assets/recovered/2010/06/actionpoint4.png" title="actionpoint4" width="426"/></a>
 <figcaption>On this circle the rule is Every 20</figcaption>
 </figure>
 <h3>Action Blocks</h3>

@@ -18,7 +18,7 @@ Every project has its own information file that by default (you havent changed t
 When a new project is created then a file called default_project_settings.info is copied into the project folder and renamed as project.info.
 
 You can create or alter the default settings by selecting System &gt; Default Project Settings from the main menu
-<p style="text-align: center;"><a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-605 aligncenter" height="86" src="/assets/placeholder-original-image.svg" title="default_project_info1" width="226"/></a></p>
+<p style="text-align: center;"><a href="/assets/recovered/2010/06/default_project_info1.png"><img alt="" class="size-full wp-image-605 aligncenter" height="86" src="/assets/recovered/2010/06/default_project_info1.png" title="default_project_info1" width="226"/></a></p>
 <p style="text-align: left;">This will create a new project information file and edit it using the project information dialog.</p>
 <p style="text-align: left;">To change the project settings associated with the project currently open click the button labelled information which lies on the right hand side of the status bar at the bottom of the main window.</p>
 <h3 style="text-align: left;">Project Information Window</h3>
@@ -34,7 +34,7 @@ You can create or alter the default settings by selecting System &gt; Default Pr
 </ul>
 <h4>The General options allow you to</h4>
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-606" height="326" src="/assets/placeholder-original-image.svg" title="Project Information Dialog1" width="430"/></a>
+<a href="/assets/recovered/2010/06/Project-Information-Dialog1.png"><img alt="" class="size-full wp-image-606" height="326" src="/assets/recovered/2010/06/Project-Information-Dialog1.png" title="Project Information Dialog1" width="430"/></a>
 <figcaption>General options</figcaption>
 </figure>
 <ol>
@@ -53,7 +53,7 @@ You can create or alter the default settings by selecting System &gt; Default Pr
 
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-607" height="326" src="/assets/placeholder-original-image.svg" title="Project Information Dialog2" width="430"/></a>
+<a href="/assets/recovered/2010/06/Project-Information-Dialog2.png"><img alt="" class="size-full wp-image-607" height="326" src="/assets/recovered/2010/06/Project-Information-Dialog2.png" title="Project Information Dialog2" width="430"/></a>
 <figcaption>Axes options</figcaption>
 </figure>
 <h4 style="text-align: left;"></h4>
@@ -68,7 +68,7 @@ You can create or alter the default settings by selecting System &gt; Default Pr
 <li>State which CNC axes will be used.</li>
 </ol>
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-608" height="326" src="/assets/placeholder-original-image.svg" title="Project Information Dialog3" width="430"/></a>
+<a href="/assets/recovered/2010/06/Project-Information-Dialog3.png"><img alt="" class="size-full wp-image-608" height="326" src="/assets/recovered/2010/06/Project-Information-Dialog3.png" title="Project Information Dialog3" width="430"/></a>
 <figcaption>Machining options</figcaption>
 </figure>
 <h4></h4>
@@ -92,7 +92,7 @@ Here you can specify
 <h4></h4>
 <h4></h4>
 <h4></h4>
-<h4><a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-609 alignright" height="326" src="/assets/placeholder-original-image.svg" title="Project Information Dialog4" width="430"/></a></h4>
+<h4><a href="/assets/recovered/2010/06/Project-Information-Dialog4.png"><img alt="" class="size-full wp-image-609 alignright" height="326" src="/assets/recovered/2010/06/Project-Information-Dialog4.png" title="Project Information Dialog4" width="430"/></a></h4>
 <h4></h4>
 <h4></h4>
 <h4>Tool Box</h4>
@@ -103,7 +103,7 @@ Here you can specify names of tools and their diameters and lengths.
 <h4></h4>
 <h4>Surface</h4>
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-610" height="326" src="/assets/placeholder-original-image.svg" title="Project Information Dialog5" width="430"/></a>
+<a href="/assets/recovered/2010/06/Project-Information-Dialog5.png"><img alt="" class="size-full wp-image-610" height="326" src="/assets/recovered/2010/06/Project-Information-Dialog5.png" title="Project Information Dialog5" width="430"/></a>
 <figcaption>Surface information</figcaption>
 </figure>
 
@@ -115,7 +115,7 @@ Here you can give the name of a file representing the surface to be used in the 
 <h4></h4>
 <h4>Data</h4>
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-611" height="326" src="/assets/placeholder-original-image.svg" title="Project Information Dialog6" width="430"/></a>
+<a href="/assets/recovered/2010/06/Project-Information-Dialog6.png"><img alt="" class="size-full wp-image-611" height="326" src="/assets/recovered/2010/06/Project-Information-Dialog6.png" title="Project Information Dialog6" width="430"/></a>
 <figcaption>Miscellaneous values</figcaption>
 </figure>
 

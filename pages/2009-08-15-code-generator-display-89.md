@@ -15,4 +15,4 @@ parent: "/software/ornamental-turning-workbench/rose-engine-project-2/"
 ---
 This display allows you to generate the gcode from the selected paths. You can view the code in the text window and save it ready for importing into your cnc system. The type of code generated is an option set in the project information.
 
-<img alt="codegenerator" class="alignnone size-full wp-image-97" height="581" src="/assets/placeholder-original-image.svg" title="codegenerator" width="533"/>
+<img alt="codegenerator" class="alignnone size-full wp-image-97" height="581" src="/assets/recovered/2009/08/codegenerator.png" title="codegenerator" width="533"/>

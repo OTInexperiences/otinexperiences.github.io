@@ -14,7 +14,7 @@ redirect_from:
 parent: "/software/ornamental-turning-workbench/general-introduction/"
 ---
 The software has a configuration file that allows the user to specify the locations of several folders and the different types of file extensions to be used. NOTE that this file is not included in the tar of the bin folder and has to be updated separately. This allows users to extract files into the bin folder without having to re-edit the configuration file each time.
-<p style="text-align: center;"><a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-597 aligncenter" height="518" src="/assets/placeholder-original-image.svg" title="Screenshot-Configuration" width="298"/></a></p>
+<p style="text-align: center;"><a href="/assets/recovered/2010/06/Screenshot-Configuration.png"><img alt="" class="size-full wp-image-597 aligncenter" height="518" src="/assets/recovered/2010/06/Screenshot-Configuration.png" title="Screenshot-Configuration" width="298"/></a></p>
 You can get to this dialog by selecting System &gt; Preferences  from the main menu.  These values are held in an XML  file called<strong> <a href="http://blog.alanbattersby.co.uk/wp-content/uploads/2010/06/OTWorkbench.exe.config.tar.gz">OTWorkbench.exe.config</a></strong> that is stored in the OTWorkbench/bin folder. A typical example for this file is
 
 &lt;?xml version="1.0" encoding="utf-8"?&gt;

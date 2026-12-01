@@ -17,7 +17,7 @@ My software is written in c# and runs under mono on Opensuse 11.2. It also works
 
 My code assumes the following folder structure
 
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="alignnone size-full wp-image-464" height="391" src="/assets/placeholder-original-image.svg" title="folders" width="511"/></a>
+<a href="/assets/recovered/2009/07/folders.png"><img alt="" class="alignnone size-full wp-image-464" height="391" src="/assets/recovered/2009/07/folders.png" title="folders" width="511"/></a>
 
 The Root folder is OTWorkbench,
 <ul>

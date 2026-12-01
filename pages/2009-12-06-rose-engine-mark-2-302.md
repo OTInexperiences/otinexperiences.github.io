@@ -45,7 +45,7 @@ I do this because the emc axis which I use only has a 2D lathe mode (and I need 
 I want to rebuild the tool station to allow independent movement in all 3 dimensions, that is along X,Y and Z together with a rotation around the vertical Y axis.
 <h2>Other Photographs of early stages in the build</h2>
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="View of machine using the milling head" class="size-full wp-image-449" height="498" src="/assets/placeholder-original-image.svg" title="img_0045-1 (Modified)" width="690"/></a>
+<a href="/assets/recovered/2010/03/img_0045-1-Modified.jpg"><img alt="View of machine using the milling head" class="size-full wp-image-449" height="498" src="/assets/recovered/2010/03/img_0045-1-Modified.jpg" title="img_0045-1 (Modified)" width="690"/></a>
 <figcaption>Using the milling head</figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ I use three stepper motors; one to rotate the spindle holding the chuck (this is
 The  tool post is able to be positioned so that the cutter is either cutting into the face of the work (along Z axis) or into the side of the work (along X axis).  The cutting frame will be held stationary and the work will be moved into the tool. The tool post can be raised and lowered slightly by turning the brass collar, this is how slight height adjustments are made.
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="View of tool post" class="size-full wp-image-447" height="493" src="/assets/placeholder-original-image.svg" title="img_0044 (Modified)" width="673"/></a>
+<a href="/assets/recovered/2010/03/img_0044-Modified.jpg"><img alt="View of tool post" class="size-full wp-image-447" height="493" src="/assets/recovered/2010/03/img_0044-Modified.jpg" title="img_0044 (Modified)" width="673"/></a>
 <figcaption>Tool post holding my home made cutting frame</figcaption>
 </figure>
 
@@ -69,7 +69,7 @@ The headstock is made from 4" x 1" aluminum and the shafts and linear bearings a
 The steppers, 20mm rail and linear bearings and ball screw were cannibalized from previous projects, everything else was bought or made  specifically for this machine.
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-425" height="456" src="/assets/placeholder-original-image.svg" title="img_0012" width="608"/></a>
+<a href="/assets/recovered/2010/02/img_0012.jpg"><img alt="" class="size-full wp-image-425" height="456" src="/assets/recovered/2010/02/img_0012.jpg" title="img_0012" width="608"/></a>
 <figcaption>Rear view of headstock</figcaption>
 </figure>
 
@@ -78,23 +78,23 @@ The headstock is mounted on a pair of rails which are 16mm diameter using four l
 The image below is a view of the underside of my machine showing how the ball nut driving the forward-backward motion is fixed to a strap that lies across the sliding head.
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-428" height="532" src="/assets/placeholder-original-image.svg" title="img_0021" width="710"/></a>
+<a href="/assets/recovered/2010/02/img_0021.jpg"><img alt="" class="size-full wp-image-428" height="532" src="/assets/recovered/2010/02/img_0021.jpg" title="img_0021" width="710"/></a>
 <figcaption>Underside of the machine</figcaption>
 </figure>
 
 The image below shows my unfinished  ornamental lathe placed alongside my plain wood turning lathe.  Also you can see the aluminum plate that will form the basis of my tool post. This plate will also run on linear bearings but will have clamps to enable it to be held rigidly at a given position (now complete ).
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-430" height="486" src="/assets/placeholder-original-image.svg" title="img_0025 (Modified)" width="638"/></a>
+<a href="/assets/recovered/2010/02/img_0025-Modified.jpg"><img alt="" class="size-full wp-image-430" height="486" src="/assets/recovered/2010/02/img_0025-Modified.jpg" title="img_0025 (Modified)" width="638"/></a>
 <figcaption>A view showing my new ornamental lathe with my plain woodturning lathe</figcaption>
 </figure>
 
 Now all I need is somewhere to put this new machine, I need another shed!!!
 <h2></h2>
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-full wp-image-456" height="398" src="/assets/placeholder-original-image.svg" title="img_0051 (Modified)" width="661"/></a>
+<a href="/assets/recovered/2010/03/img_0051-Modified.jpg"><img alt="" class="size-full wp-image-456" height="398" src="/assets/recovered/2010/03/img_0051-Modified.jpg" title="img_0051 (Modified)" width="661"/></a>
 <figcaption>View from the rear of the machine</figcaption>
 </figure>
 
-<a href="/assets/placeholder-original-image.svg"><img alt="View of machine" class="alignnone size-full wp-image-442" height="515" src="/assets/placeholder-original-image.svg" title="img_0040-1 (Modified)" width="601"/></a>
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="alignnone size-full wp-image-454" height="426" src="/assets/placeholder-original-image.svg" title="img_0049" width="568"/></a>
+<a href="/assets/recovered/2010/03/img_0040-1-Modified.jpg"><img alt="View of machine" class="alignnone size-full wp-image-442" height="515" src="/assets/recovered/2010/03/img_0040-1-Modified.jpg" title="img_0040-1 (Modified)" width="601"/></a>
+<a href="/assets/recovered/2010/03/img_0049.jpg"><img alt="" class="alignnone size-full wp-image-454" height="426" src="/assets/recovered/2010/03/img_0049.jpg" title="img_0049" width="568"/></a>

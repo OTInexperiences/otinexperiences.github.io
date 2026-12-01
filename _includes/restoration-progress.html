@@ -1,0 +1,56 @@
+{% assign recovered = site.posts | where: 'recovery_status', 'recovered' %}
+{% assign partial = site.posts | where: 'recovery_status', 'partial' %}
+{% assign page_count = 0 %}
+{% assign incomplete_pages = 0 %}
+{% assign missing = 0 %}
+{% assign documents = site.posts | concat: site.pages %}
+{% for document in documents %}
+  {% assign prefix = document.path | slice: 0, 6 %}
+  {% if prefix == 'pages/' %}
+    {% assign page_count = page_count | plus: 1 %}
+    {% if document.recovery_status == 'incomplete' %}{% assign incomplete_pages = incomplete_pages | plus: 1 %}{% endif %}
+  {% endif %}
+  {% assign post_prefix = document.path | slice: 0, 7 %}
+  {% if prefix == 'pages/' or post_prefix == '_posts/' %}
+    {% assign source = document.content | default: '' %}
+    {% assign image_parts = source | split: '<img' %}
+    {% for part in image_parts offset:1 %}
+      {% assign tag = part | split: '>' | first %}
+      {% if tag contains 'placeholder-original-image.svg' %}{% assign missing = missing | plus: 1 %}{% endif %}
+    {% endfor %}
+    {% assign markdown_parts = source | split: '![' %}
+    {% for part in markdown_parts offset:1 %}
+      {% assign target = part | split: ')' | first %}
+      {% if target contains 'placeholder-original-image.svg' %}{% assign missing = missing | plus: 1 %}{% endif %}
+    {% endfor %}
+    {% assign extra_missing = document.missing_images | default: 0 %}
+    {% assign missing = missing | plus: extra_missing %}
+  {% endif %}
+{% endfor %}
+<section class="restoration-progress" aria-labelledby="restoration-heading" markdown="0">
+<style>
+.restoration-progress { border-top: 1px solid #ddd; padding-top: 1rem; margin-top: 2rem; }
+.restoration-progress .restoration-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; border: 1px solid #ddd; padding: 1rem; margin-bottom: 1rem; border-radius: 4px; }
+.restoration-progress .restoration-grid div { min-width: 0; }
+.restoration-progress .restoration-grid dt { font-size: .9rem; font-weight: normal; }
+.restoration-progress .restoration-grid dd { margin: 0; font-size: 1.7rem; line-height: 1.3; }
+.restoration-progress .restoration-outstanding { padding-left: 1.25rem; }
+</style>
+<h2 id="restoration-heading">Restoration progress</h2>
+<p>The restoration of OTInexperiences is ongoing. As more original material is discovered, the archive will be updated.</p>
+<dl class="restoration-grid">
+<div><dt>Posts recovered</dt><dd>{{ recovered.size }}</dd></div>
+<div><dt>Posts partially recovered</dt><dd>{{ partial.size }}</dd></div>
+<div><dt>Page files in the archive</dt><dd>{{ page_count }}</dd></div>
+<div><dt>Missing images restored</dt><dd>{{ site.data.restoration.images_restored }}</dd></div>
+</dl>
+<h3>Known outstanding material</h3>
+<ul class="restoration-outstanding">
+<li>Incomplete blog posts: {{ partial.size }}</li>
+<li>Pages marked incomplete: {{ incomplete_pages }}</li>
+<li>Known missing images: at least {{ missing }}</li>
+<li>Original software, downloads and historical links: under review</li>
+</ul>
+<p>If you happen to have any copies of the original articles, photographs or software, I would love to <a href="mailto:{{ site.email | escape }}">hear from you</a>.</p>
+<p><small>Recovery register last updated: {{ site.data.restoration.updated | date: "%d %B %Y" }}.</small></p>
+</section>

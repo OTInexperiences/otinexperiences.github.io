@@ -21,7 +21,7 @@ The  GRose program assumes the following axis allocations
 <li>C is the main spindle rotation axis</li>
 <li>V is the cutter depth movement axis</li>
 </ul>
-<p style="text-align: center;"><a href="/assets/placeholder-original-image.svg"><img alt="" class="aligncenter size-thumbnail wp-image-1340" height="150" src="/assets/placeholder-original-image.svg" title="axes" width="150"/></a></p>
+<p style="text-align: center;"><a href="/assets/recovered/2011/07/axes.png"><img alt="" class="aligncenter size-thumbnail wp-image-1340" height="150" src="/assets/recovered/2011/07/axes-150x150.png" title="axes" width="150"/></a></p>
 <h2>Functionality</h2>
 <h3>Spindles</h3>
 The program supports two spindles, a main spindle and a pumping spindle. These spindles can each contain up to 20 rosettes.  The outlines of all rosettes on a spindle are combined together in order to make the shape defined by a single rotation of the spindle. This outline is defined for any angular position either as a corresponding single radius value  returned is the global variable<strong> #&lt;_result&gt;</strong> or as a two dimensional vector value returned in the global variables <strong>#&lt;resultX&gt;</strong> and<strong> #&lt;_resultY&gt;</strong>.

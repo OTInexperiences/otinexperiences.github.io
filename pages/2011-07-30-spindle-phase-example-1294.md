@@ -41,7 +41,7 @@ o&lt;Generate_Path&gt; call [0] [1] [360] [#&lt;_Feedrate&gt;] [#&lt;_ToolOffset
 g0 x0 b0 v[#&lt;_Safeheight&gt;]
 M2</pre>
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-medium wp-image-1295" height="300" src="/assets/placeholder-original-image.svg" title="preplot1" width="300"/></a>
+<a href="/assets/recovered/2011/07/preplot1.png"><img alt="" class="size-medium wp-image-1295" height="300" src="/assets/recovered/2011/07/preplot1-300x300.png" title="preplot1" width="300"/></a>
 <figcaption>emc plot of path</figcaption>
 </figure>
 

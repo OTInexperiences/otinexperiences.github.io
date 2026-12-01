@@ -19,14 +19,14 @@ After my earlier attempt at infilling with pewter I had some left over. So I tho
 So I started by making a simple mould by turning flat a scrap piece of pine I have had lying about the workshop and adding a rim made from mdf.
 
 <figure class="wp-recovered-caption">
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2011/06/IMG_0304.jpg"><img alt="" class="size-medium wp-image-1092" height="240" src="/assets/placeholder-original-image.svg" title="IMG_0304" width="300"/></a>
+<a href="/assets/recovered/2011/06/IMG_0304.jpg"><img alt="" class="size-medium wp-image-1092" height="240" src="/assets/recovered/2011/06/IMG_0304.jpg" title="IMG_0304" width="300"/></a>
 <figcaption>First version of mould</figcaption>
 </figure>
 
 So I put the mould still held in my small chuck on my simple leveling table (used when pouring resin casts), heated the pewter and filled the mould with molten pewter.
 
 <figure class="wp-recovered-caption">
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2011/06/IMG_0308.jpg"><img alt="" class="aligncenter size-medium wp-image-1094" height="225" src="/assets/placeholder-original-image.svg" title="IMG_0308" width="300"/></a>
+<a href="/assets/recovered/2011/06/IMG_0308.jpg"><img alt="" class="aligncenter size-medium wp-image-1094" height="225" src="/assets/recovered/2011/06/IMG_0308.jpg" title="IMG_0308" width="300"/></a>
 <figcaption>casting setup</figcaption>
 </figure>
 
@@ -41,10 +41,10 @@ So back to the drawing board for mould version 2 which I made  by milling out a
 <td>
 
 <figure class="wp-recovered-caption">
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2011/06/IMG_0309.jpg"><img alt="" class="size-medium wp-image-1095" height="214" src="/assets/placeholder-original-image.svg" title="IMG_0309" width="300"/></a>
+<a href="/assets/recovered/2011/06/IMG_0309.jpg"><img alt="" class="size-medium wp-image-1095" height="214" src="/assets/recovered/2011/06/IMG_0309.jpg" title="IMG_0309" width="300"/></a>
 <figcaption>Second attempt with aluminium mould</figcaption>
 </figure></td>
-<td><a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2011/06/IMG_0313.jpg"><img alt="" class="size-medium wp-image-1096 alignright" height="151" src="/assets/placeholder-original-image.svg" title="IMG_0313" width="300"/></a></td>
+<td><a href="/assets/recovered/2011/06/IMG_0313.jpg"><img alt="" class="size-medium wp-image-1096 alignright" height="151" src="/assets/recovered/2011/06/IMG_0313.jpg" title="IMG_0313" width="300"/></a></td>
 </tr>
 </tbody>
 </table>

@@ -9,7 +9,15 @@
 
     <main class="page-content" aria-label="Content">
       <div class="wrapper">
-        {{ content }}
+        {% if page.layout == 'post' or page.url == '/blog/' %}
+          <link rel="stylesheet" href="{{ '/assets/css/blog-sidebar.css' | relative_url }}">
+          <div class="ot-blog-columns">
+            <div class="ot-blog-main">{{ content }}</div>
+            {% include blog-sidebar.html %}
+          </div>
+        {% else %}
+          {{ content }}
+        {% endif %}
       </div>
     </main>
 

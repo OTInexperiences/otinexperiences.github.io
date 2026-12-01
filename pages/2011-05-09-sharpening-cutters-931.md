@@ -15,7 +15,7 @@ redirect_from:
 Obviously you need to be able to sharpen your cutters in order to get a decent finish.  I use my Tormek water stone to grinding the initial shape with the help of a simple jig I made to fit the tormek system.
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-medium wp-image-932" height="177" src="/assets/placeholder-original-image.svg" title="IMG_0111" width="300"/></a>
+<a href="/assets/recovered/2011/05/IMG_0111.jpg"><img alt="" class="size-medium wp-image-932" height="177" src="/assets/recovered/2011/05/IMG_0111-300x177.jpg" title="IMG_0111" width="300"/></a>
 <figcaption>Grinding jig for Tormek</figcaption>
 </figure>
 
@@ -24,7 +24,7 @@ This allows me to set the angle of the face to be ground in two directions.
 To finish my cutters I have constructed a small lapping wheel 150mm in diameter which is driven from the tormek using some poly belting.
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-medium wp-image-933" height="225" src="/assets/placeholder-original-image.svg" title="IMG_0108" width="300"/></a>
+<a href="/assets/recovered/2011/05/IMG_0108.jpg"><img alt="" class="size-medium wp-image-933" height="225" src="/assets/recovered/2011/05/IMG_0108-300x225.jpg" title="IMG_0108" width="300"/></a>
 <figcaption>Lapping machine</figcaption>
 </figure>
 

@@ -19,7 +19,7 @@ This project allows you to simulate a Rose Engine to generate the cutting paths 
 
 The image is a view of a typical Rose Engine project showing the Toolpath pane and the Headstock pane. The image in the Toolpath pane is three dimensional and can be rotated etc to allow the path to be viewed from different directions. As you see in the image below when the image is rotated  we can see that the <a href=" http://blog.alanbattersby.co.uk/ornamental-turning-workbench/project-information/surface/" target="_self">surface</a> displayed in this instance is not flat and that the two paths lie beneath it.
 
-<img alt="OTWB2" class="alignnone size-medium wp-image-64" height="300" src="/assets/placeholder-original-image.svg" title="OTWB2" width="400"/>
+<img alt="OTWB2" class="alignnone size-medium wp-image-64" height="300" src="/assets/recovered/2009/08/OTWB2.png" title="OTWB2" width="400"/>
 
 One of seven pre-selected viewpoints can be chosen. These are to look along the x,y or z axes in a positive or negative direction or to look at a slightly rotated view.  Alternatively the mouse can be dragged along the pane pressing the left button to pan up or down or pressing the right button to rotate. Finally the mousewheel can be moved to alter the scale allowing us to zoom into or out of the view.
 

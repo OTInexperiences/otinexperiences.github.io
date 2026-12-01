@@ -15,7 +15,7 @@ redirect_from:
 This is a repeat of an earlier program but this time using RoseG.
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-medium wp-image-1302" height="300" src="/assets/placeholder-original-image.svg" title="badge3" width="280"/></a>
+<a href="/assets/recovered/2011/08/badge3.png"><img alt="" class="size-medium wp-image-1302" height="300" src="/assets/recovered/2011/08/badge3-280x300.png" title="badge3" width="280"/></a>
 <figcaption>emc pre-plot of path</figcaption>
 </figure>
 <h3>Program fragment</h3>

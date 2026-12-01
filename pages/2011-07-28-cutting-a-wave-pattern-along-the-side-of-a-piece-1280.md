@@ -17,7 +17,7 @@ In my earlier examples (1 and 2) the cutter was facing towards the chuck what a 
 In this example the wave pattern is cut longtitudinally so that each wave seems to go from the top to the bottom of the piece not around it. Therefore the cutter depth direction must be into the side of the work along the -X direction. To make the wave the spindle moves along its  longtitudinal axis here Y whilst the spindle axis B is rotated by a small amount from its mean position.
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="size-medium wp-image-1281" height="294" src="/assets/placeholder-original-image.svg" title="wavyedge1" width="300"/></a>
+<a href="/assets/recovered/2011/07/wavyedge1.png"><img alt="" class="size-medium wp-image-1281" height="294" src="/assets/recovered/2011/07/wavyedge1-300x294.png" title="wavyedge1" width="300"/></a>
 <figcaption>emc pre plot of paths</figcaption>
 </figure>
 

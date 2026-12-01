@@ -18,7 +18,7 @@ redirect_from:
 
 
 <figure class="wp-recovered-caption">
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2011/07/IMG_03801.jpg"><img alt="" class="aligncenter size-medium wp-image-1201" height="263" src="/assets/placeholder-original-image.svg" title="IMG_0380" width="300"/></a>
+<a href="/assets/recovered/2011/07/IMG_03801.jpg"><img alt="" class="aligncenter size-medium wp-image-1201" height="263" src="/assets/recovered/2011/07/IMG_03801.jpg" title="IMG_0380" width="300"/></a>
 <figcaption>New head for cutting frame</figcaption>
 </figure>
 
@@ -27,18 +27,18 @@ The flywheel connected to my 1/2 hp motor is 100mm diameter, the pulley attached
 The image below shows the head fixed onto a small 100mm extension to allow me to reach into the bottom of boxes etc. I can make the extension as large as I want by adding on other extension pieces. Of course vibration will become a problem with longer lengths.
 
 <figure class="wp-recovered-caption">
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2011/07/IMG_0379.jpg"><img alt="" class="size-medium wp-image-1199" height="300" src="/assets/placeholder-original-image.svg" title="IMG_0379" width="295"/></a>
+<a href="/assets/recovered/2011/07/IMG_0379.jpg"><img alt="" class="size-medium wp-image-1199" height="300" src="/assets/recovered/2011/07/IMG_0379.jpg" title="IMG_0379" width="295"/></a>
 <figcaption>New head for cutting frame</figcaption>
 </figure>
 
 I made a small bracket holding two small pulleys to allow me to run the polycord driving belt horizontally when reaching into confined spaces. Below is a view with the cutter facing towards the work
 
 <figure class="wp-recovered-caption">
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2011/07/IMG_0373.jpg"><img alt="" class="size-medium wp-image-1204" height="225" src="/assets/placeholder-original-image.svg" title="IMG_0373" width="300"/></a>
+<a href="/assets/recovered/2011/07/IMG_0373.jpg"><img alt="" class="size-medium wp-image-1204" height="225" src="/assets/recovered/2011/07/IMG_0373.jpg" title="IMG_0373" width="300"/></a>
 <figcaption>view of cutter</figcaption>
 </figure>
 
 <figure class="wp-recovered-caption">
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2011/07/IMG_0371.jpg"><img alt="" class="size-medium wp-image-1202" height="225" src="/assets/placeholder-original-image.svg" title="IMG_0371" width="300"/></a>
+<a href="/assets/recovered/2011/07/IMG_0371.jpg"><img alt="" class="size-medium wp-image-1202" height="225" src="/assets/recovered/2011/07/IMG_0371.jpg" title="IMG_0371" width="300"/></a>
 <figcaption>View of cutter facing away from work so you can see the pulley arrangement</figcaption>
 </figure>

@@ -1,0 +1,16 @@
+ .ot-blog-columns {display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:28px;align-items:start;}
+.ot-blog-main {min-width:0;overflow-wrap:anywhere;}
+.ot-blog-sidebar {min-width:0;font-size:14px;}
+.ot-sidebar-box {border:1px solid #ddd;border-radius:4px;padding:12px;margin-bottom:18px;}
+.ot-sidebar-box h2 {font-size:17px;font-weight:500;margin:0 0 12px;}
+.ot-sidebar-box ul {margin:0 0 0 16px;}
+.ot-calendar-controls:not([hidden]) {display:flex;align-items:center;justify-content:space-between;gap:4px;margin-bottom:8px;}
+.ot-calendar-controls button {background:transparent;color:inherit;border:1px solid #ddd;border-radius:4px;min-width:28px;min-height:32px;cursor:pointer;font-size:20px;}
+.ot-calendar-controls button:disabled {opacity:.35;cursor:default;}
+.ot-calendar-table {width:100%;table-layout:fixed;border-collapse:collapse;margin:0;font-size:12px;}
+.ot-calendar-table th,.ot-calendar-table td {padding:0;text-align:center;border:0;background:transparent;color:inherit;height:26px;}
+.ot-calendar-table td button {width:100%;min-height:26px;border:0;background:#e5edf5;color:#24598b;font:inherit;font-weight:bold;cursor:pointer;}
+.ot-calendar-table td button[aria-pressed=true] {outline:2px solid #24598b;outline-offset:-2px;}
+.ot-calendar-table td span {opacity:.55;}
+.ot-calendar-entries {margin-top:10px;}
+@media(max-width: 700px){.ot-blog-columns {grid-template-columns:minmax(0,1fr);gap:20px;}.ot-blog-sidebar {max-width:100%;}.ot-calendar-table td button {min-height:36px;}}

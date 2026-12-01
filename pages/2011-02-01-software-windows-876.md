@@ -16,7 +16,7 @@ parent: "/software/"
 Recently I have been busy writing a windows version of the OTWorkbench.  I have taken the opportunity to redo - remove some sections of the original. Specifically I have no intention of adding path masking as it is a facility I dont think I will require.
 
 <figure class="wp-recovered-caption">
-<a href="/assets/placeholder-original-image.svg"><img alt="View of Mainwindow" class="size-full wp-image-961" height="665" src="/assets/placeholder-original-image.svg" title="MainWindow" width="962"/></a>
+<a href="/assets/recovered/2011/02/MainWindow.png"><img alt="View of Mainwindow" class="size-full wp-image-961" height="665" src="/assets/recovered/2011/02/MainWindow.png" title="MainWindow" width="962"/></a>
 <figcaption>View of main window</figcaption>
 </figure>
 
@@ -31,7 +31,7 @@ Install - OTWB requires several folders to store its data. You need an area to s
 
 As installed the program assumes the following folder structure.
 
-<a href="/assets/placeholder-original-image.svg"><img alt="" class="alignnone size-medium wp-image-970" height="226" src="/assets/placeholder-original-image.svg" title="folder" width="300"/></a>
+<a href="/assets/recovered/2011/02/folder.png"><img alt="" class="alignnone size-medium wp-image-970" height="226" src="/assets/recovered/2011/02/folder-300x226.png" title="folder" width="300"/></a>
 
 That is a root folder containing two sub folders called Library and Projects.
 

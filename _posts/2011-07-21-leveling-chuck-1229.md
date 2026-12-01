@@ -22,7 +22,7 @@ I machined the boss to take out most of its thickness till all I had left of the
 
 I then bolted the boss into the recess I had machined with five equi-spaced 5mm machine screws. Also in this disc I drilled and tapped three 6mm diameter holes to exactly match the 3 untapped holes in my faceplate.
 
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2011/07/IMG_0388.jpg"><img alt="" class="aligncenter size-medium wp-image-1231" height="225" src="/assets/placeholder-original-image.svg" title="IMG_0388" width="300"/></a>
+<a href="/assets/recovered/2011/07/IMG_0388.jpg"><img alt="" class="aligncenter size-medium wp-image-1231" height="225" src="/assets/recovered/2011/07/IMG_0388.jpg" title="IMG_0388" width="300"/></a>
 
 Three 6mm diameter cap head screws are placed in the untapped holes in the faceplate and threaded onto the spindle thread carrier plate. These are tightened so as to pull the carrier plate towards the faceplate. The three 8mm cap head bolts are threaded into the faceplate with their heads facing towards the carrier plate so as you unscrew them they will tend to push the carrier plate away from the faceplate.
 
@@ -32,4 +32,4 @@ By the way the thick aluminium washer you see in the photo above is there to mak
 
 To test the leveling capability I used my cole jaws which are 16 inches in diameter. After fiddling with the chuck I managed to adjust it so that the discrepancy was less than 0.1mm at the edge of the jaws (8 inches from the centre of the spindle). I am sure that if I spent longer I would achieve a better result. As it is I wanted the chuck to be able to level a pewter disc only 4-5 inches in diameter so I am fairly confident in its ability to do this.
 
-<a href="http://otinexperiences.co.uk/blog/wp-content/uploads/2011/07/IMG_0386.jpg"><img alt="" class="aligncenter size-medium wp-image-1230" height="225" src="/assets/placeholder-original-image.svg" title="IMG_0386" width="300"/></a>
+<a href="/assets/recovered/2011/07/IMG_0386.jpg"><img alt="" class="aligncenter size-medium wp-image-1230" height="225" src="/assets/recovered/2011/07/IMG_0386.jpg" title="IMG_0386" width="300"/></a>
