@@ -58,3 +58,11 @@ html { scroll-padding-top: 80px; }
 @media (max-width: 600px) {
   .site-header .oti-brand-tagline { font-size: 12px !important; margin-left: auto; text-align: right; }
 }
+
+/* Search entry: same icon as Skynet, aligned with existing navigation. */
+.oti-sticky-nav .oti-search-link svg { vertical-align: middle; }
+.oti-menu-links .oti-search-link { display: inline-flex; align-items: center; gap: 8px; }
+.oti-search-link:focus-visible { outline: 2px solid #2a7ae2; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .oti-sticky-nav .trigger .oti-search-link { display: inline-flex; align-items: center; min-height: 44px; }
+}

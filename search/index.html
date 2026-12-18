@@ -1,0 +1,17 @@
+---
+layout: page
+title: Search
+description: Search the OTInexperiences archive.
+permalink: /search/
+search_exclude: true
+---
+<link rel="stylesheet" href="{{ '/assets/css/search.css' | relative_url }}">
+<div class="shed-search" data-index="{{ '/search/index.json' | relative_url }}">
+  <label for="shed-search-query">Search the website</label>
+  <input id="shed-search-query" type="search" placeholder="e.g. rose engine, rosettes, CNC" autocomplete="off" disabled>
+  <p id="shed-search-status" role="status" aria-live="polite">Loading search…</p>
+  <ol id="shed-search-results" aria-label="Search results"></ol>
+  <button id="shed-search-more" type="button" hidden>Show more results</button>
+  <noscript>Search requires JavaScript. You can still browse the <a href="{{ '/blog/' | relative_url }}">blog</a> and other pages.</noscript>
+</div>
+<script defer src="{{ '/assets/js/search.js' | relative_url }}"></script>

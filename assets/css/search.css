@@ -1,0 +1,14 @@
+
+.shed-search { max-width: 100%; }
+.shed-search label { display: block; font-weight: 600; margin-bottom: 8px; }
+.shed-search input { box-sizing: border-box; width: 100%; padding: 12px; border: 1px solid #828282; border-radius: 4px; font: inherit; color: #111; background: #fdfdfd; }
+.shed-search :focus-visible { outline: 2px solid #2a7ae2; outline-offset: 3px; }
+#shed-search-status { margin: 16px 0 24px; color: #666; }
+#shed-search-results { list-style: none; padding: 0; margin: 0; }
+#shed-search-results li { border: 1px solid #e8e8e8; border-radius: 4px; padding: 20px; margin: 0 0 20px; }
+#shed-search-results h2 { font-size: 21px; margin: 4px 0 8px; }
+#shed-search-results p { margin: 0; }
+.shed-search-type { color: #2a7ae2; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+#shed-search-more { font: inherit; background: #333; color: #fff; border: 0; border-radius: 4px; padding: 10px 16px; cursor: pointer; }
+
+#shed-search-more[hidden] { display: none; }

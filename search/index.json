@@ -1,0 +1,20 @@
+---
+layout: null
+permalink: /search/index.json
+search_exclude: true
+sitemap: false
+---
+{%- assign items = site.posts | concat: site.pages -%}
+{%- assign emitted = false -%}
+[
+{%- for item in items -%}
+  {%- if item.search_exclude == true or item.title == nil or item.title == empty or item.url == '/404.html' -%}{%- continue -%}{%- endif -%}
+  {%- unless item.layout == 'post' or item.layout == 'page' -%}{%- continue -%}{%- endunless -%}
+  {%- if emitted -%},{%- endif -%}
+  {%- assign emitted = true -%}
+  {%- assign labels = item.categories | default: empty -%}
+  {%- assign tags = item.tags | default: empty -%}
+  {%- assign summary = item.summary | default: item.description | default: '' -%}
+  {"title":{{ item.title | strip_html | jsonify }},"url":{{ item.url | relative_url | jsonify }},"type":{% if item.layout == 'post' %}"Blog post"{% else %}"Page"{% endif %},"categories":[{% for label in labels %}{{ label | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],"tags":[{% for tag in tags %}{{ tag | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],"summary":{{ summary | strip_html | normalize_whitespace | jsonify }},"body":{{ item.content | markdownify | strip_html | normalize_whitespace | jsonify }}}
+{%- endfor -%}
+]

@@ -37,6 +37,7 @@
           {%- for item in site.data.navigation -%}
             <a class="page-link" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
           {%- endfor -%}
+          <a class="page-link oti-search-link" href="{{ '/search/' | relative_url }}" aria-label="Search website"{% if page.url == '/search/' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></a>
         </div>
 
       </nav>
@@ -54,6 +55,7 @@
       {% for item in site.data.navigation %}
       <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
       {% endfor %}
+      <a class="oti-search-link" href="{{ '/search/' | relative_url }}" aria-label="Search website"{% if page.url == '/search/' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg> Search</a>
     </nav>
     <div class="oti-menu-footer">{{ site.description | escape }}</div>
   </div>
